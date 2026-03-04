@@ -50,6 +50,9 @@ python gui_duplicate_finder.py
 5. Запуск через командную строку в режиме имитации удаления:
 ```
 python duplicate_finder.py e:\\repo\\converter-tk\\source --dry-run
+```
+или
+```
 python duplicate_finder.py e:/repo/converter-tk/source --dry-run
 ```
 
